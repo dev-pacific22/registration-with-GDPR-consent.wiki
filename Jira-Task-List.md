@@ -8,7 +8,7 @@ As an  individual, I should be able to register to the app with his primary info
 After user enters all his data app should have ask for user consent to make app GDPR compliance.
 So once user acknowledge all the the consent then only he can enter into the app and can access app features. 
 
-**Acceptance criteria:** 
+**Acceptance criteria:**
 
 Individual should be able to register into the app. 
 
@@ -30,11 +30,11 @@ Password : Should be at least 8 character long.
 
 Once user enter all valid data should be  ask for user consents. 
 
-**Acceptance criteria: **
+**Acceptance criteria:**
 
 Individual should be able to  enter his data. 
 
-**Definition of done: **
+**Definition of done:**
 
 Individual should be able to enter all his data with all validations. 
 Once user acknowledge all the user consent then he should be redirect to the home screen of the app. 
@@ -56,11 +56,11 @@ Individual have ability to ask organisation  to correct any inaccuracy in their 
 Individual should be able to ask organisation to completely delete his data held by the organisation. 
 Use should be able to acknowledge all the consent 
 
-**Acceptance criteria : **
+**Acceptance criteria :**
 
 Individual should be ask for user consents screen.
 
-**Definition of done: **
+**Definition of done:**
 
 Individual should be ask for user consents screen.
 User should be able to acknowledge all the user consent.
